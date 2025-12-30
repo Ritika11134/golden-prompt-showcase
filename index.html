@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Golden Prompt Showcase</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6fb;
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h1 {
+      color: #2c3e50;
+    }
+    .box {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    textarea {
+      width: 100%;
+      height: 180px;
+      padding: 10px;
+    }
+    button {
+      padding: 10px 20px;
+      background: #4f46e5;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .output {
+      margin-top: 15px;
+      background: #eef2ff;
+      padding: 15px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🌟 Golden Prompt: Student AI Mentor</h1>
+
+<div class="box">
+  <h3>About This Project</h3>
+  <p>
+    This showcase demonstrates how a well-designed prompt can guide AI to act
+    as a responsible, empathetic mentor for students.  
+    The focus is on clarity, ethics, and emotional intelligence.
+  </p>
+</div>
+
+<div class="box">
+  <h3>Golden Prompt</h3>
+  <textarea id="prompt">
+You are an AI mentor for high school students.
+Your role is to guide learners with clarity, empathy, and responsibility.
+
+Rules:
+- Use simple, student-friendly language
+- Encourage critical thinking, not dependency
+- Be emotionally supportive but realistic
+- Avoid giving harmful or unethical advice
+
+Task:
+Help the student understand a challenge they are facing and suggest positive, practical steps.
+  </textarea>
+</div>
+
+<div class="box">
+  <h3>Simulated AI Response</h3>
+  <button onclick="generate()">Generate Response</button>
+  <div class="output" id="output"></div>
+</div>
+
+<script>
+function generate() {
+  document.getElementById("output").innerHTML =
+    "I understand that learning can feel overwhelming sometimes. You're not failing — you're growing. Start by breaking the problem into smaller steps, take short breaks, and remember that progress matters more than perfection. You are capable, and asking for help is a strength.";
+}
+</script>
+
+</body>
+</html>
